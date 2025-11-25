@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import products from "../data/products";
 import CategoryGroup from "../components/CategoryGroup";
 
@@ -11,10 +12,11 @@ export default function ProductListingPage() {
         <div className="landing-bg" />
         <div className="landing-content">
           <h1>Bring nature home</h1>
+          <h3 className="company-name">GreenThumb</h3>
           <p className="company-paragraph">
             GreenThumb provides carefully selected houseplants to brighten your home and improve air quality.
           </p>
-          <a className="btn-large" href="#products">Get Started</a>
+          <Link className="btn-large" to="/#products">Get Started</Link>
         </div>
       </section>
 
